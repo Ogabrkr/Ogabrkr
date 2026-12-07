@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2e5be8&height=170&section=header&text=Gabriel%20Kono&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=IA%20%26%20Engenharia%20de%20Software%20%E2%80%A2%20UFPR&descAlignY=58&descSize=16" alt="Gabriel Kono" width="100%" />
+<h1>Gabriel Kono</h1>
+<p><b>IA &amp; Engenharia de Software • UFPR</b></p>
 
 <a href="https://github.com/Ogabrkr">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=2E5BE8&center=true&vCenter=true&width=560&lines=Desenvolvedor+Python;IA+aplicada+%C3%A0+ci%C3%AAncia;Apps+para+Android%2C+Windows+e+Linux;Ferramentas+locais+e+offline" alt="Typing SVG" />
@@ -103,4 +104,3 @@ Sou estudante de **Inteligência Artificial e Engenharia de Software** na Univer
   -->
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e5be8,100:0f172a&height=100&section=footer" alt="" width="100%" />
