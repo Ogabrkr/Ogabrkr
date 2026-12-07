@@ -20,10 +20,11 @@
 Sou estudante de **Inteligência Artificial e Engenharia de Software** na Universidade Federal do Paraná (UFPR), em Jandaia do Sul, e estou na área de tecnologia desde 2022. Gosto de software que resolve um problema concreto, roda na máquina de quem usa e não pede mais do que precisa.
 
 - 🐍 **Especialidade:** Python, da automação e scripts a ferramentas de dados e IA
-- 💻 **Experiência:** Android, Linux (Fedora), Windows, VS Code, Git e GitHub
+- 💻 **Experiência:** Android, Linux, Windows, VS Code, Git e GitHub
 - 🔭 **Agora:** IA aplicada à química analítica num laboratório da UFPR, interpretando dados de espectrometria de massas
-- 🌱 **Estudando:** aprendizado de máquina, Rust e engenharia reversa
-- 🛠️ **Gosto de construir:** ferramentas offline, apps educativos e jogos
+- 🌱 **Estudando:** aprendizado de máquina e engenharia reversa
+- 🛠️ **Gosto de construir:** coisas realmente úteis no dia a dia
+- 🤖 **Workflows de IA:** agentes, automações e pipelines que encadeiam modelos e ferramentas, bem além de digitar prompts num chat
 - 🔐 **Interesse:** segurança da informação e pentesting
 
 ## Tecnologias
