@@ -16,13 +16,14 @@
 
 ## Sobre mim
 
-Sou estudante de **Inteligência Artificial e Engenharia de Software** na Universidade Federal do Paraná (UFPR), em Jandaia do Sul. Gosto de software que resolve um problema concreto, roda na máquina de quem usa e não pede mais do que precisa.
+Sou estudante de **Inteligência Artificial e Engenharia de Software** na Universidade Federal do Paraná (UFPR), em Jandaia do Sul, e estou na área de tecnologia desde 2022. Gosto de software que resolve um problema concreto, roda na máquina de quem usa e não pede mais do que precisa.
 
 - 🐍 **Especialidade:** Python, da automação e scripts a ferramentas de dados e IA
 - 💻 **Experiência:** Android, Linux (Fedora), Windows, VS Code, Git e GitHub
 - 🔭 **Agora:** IA aplicada à química analítica num laboratório da UFPR, interpretando dados de espectrometria de massas
 - 🌱 **Estudando:** aprendizado de máquina, Rust e engenharia reversa
 - 🛠️ **Gosto de construir:** ferramentas offline, apps educativos e jogos
+- 🔐 **Interesse:** segurança da informação e pentesting
 
 ## Tecnologias
 
@@ -83,17 +84,6 @@ Sou estudante de **Inteligência Artificial e Engenharia de Software** na Univer
     </td>
   </tr>
 </table>
-
-## Estatísticas
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ogabrkr&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=2e5be8&icon_color=2e5be8&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ogabrkr&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=2e5be8&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ogabrkr&hide_border=true&background=0d1117&ring=2e5be8&fire=2e5be8&currStreakLabel=2e5be8&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&locale=pt_BR" alt="Sequência de contribuições" />
-</div>
 
 ## Contato
 
